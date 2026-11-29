@@ -3476,6 +3476,34 @@
         "FT: Irán y el double tapping en Ormuz; multinacionales de EE. UU. y fisco irlandés; perfil de Sánchez",
         "Palabra del día: cuenta remunerada frente a depósito a plazo fijo"
       ]
+    },
+    {
+      "fecha": "2026-11-29",
+      "enviado_utc": "2026-11-29T07:50:00Z",
+      "nota": "Domingo, disparado por API tras el correo de datos (07:14Z). Sin MultiVersial/Klosh/Guardian (fin de semana); TLDR/TLDR AI 27/11 ya usadas (no hubo TLDR el 28/11). The Trader 183 y Dinero Claro 25/11 ya usados: omitidos. Secciones 1, 2 y 3 (España/Mundo) solo con web (BBC RSS, Techmeme, Europa Press, EL PAÍS). Dans 29/11 usado. Mikel vuelve MXP-BIO. Fuentes de economía 'Economía', 'Europa Press - Finanzas' y FT 'Global Economy' con 0 titulares.",
+      "titulares": [
+        "OpenAI contrademanda a Apple por secretos comerciales (empleado que volvió a Apple, presión a proveedores)",
+        "Google paraliza la obra 'ilegal' de su centro de datos de IA en Farciennes (Bélgica)",
+        "SAP confirma ciberataque (tokens de empleados, código en GitHub) y estudia 10.000 despidos",
+        "DWP (Reino Unido) confirma ciberataque a su portal de prestaciones",
+        "DeepMind (Kavukcuoglu, FT): el salto de Gemini se debe a la automejora recursiva (RSI)",
+        "DeepSeek: evaluación de Concordia AI sobre V4 Pro (capacidad limitada de autorreplicarse/engañar)",
+        "Seguimiento OpenAI: corrige facturación de GPT-6.2 Astra/Sol, límites hasta 40 % antes",
+        "Samsung prepara su primer humanoide para el CES",
+        "Radar: estudio 'task framing' y sabotaje de Claude Code (HN 961) + Sweeney (HN 787); Anthropic: 'exceso de cautela'",
+        "Radar: elementalsouls/Claude-BugHunter (+1.367/día)",
+        "Radar: paper OS-Omni (agentes de ordenador, Opus 5.5 68,5 % vs 77,3 % humano)",
+        "Radar: mvanhorn/last30days-skill (+513/día)",
+        "Elecciones generales 29-N: 38,6 M de electores, 4.622 candidatos, resultados ~21:00",
+        "Modelo de EL PAÍS: PP-Vox lo más probable, 40 escaños en el aire",
+        "Israel: Netanyahu ofrece a Eisenkot la rotación encabezando él primero",
+        "Afganistán: explosión en Kunar mata a 10 alumnos y hiere a 110",
+        "Myanmar: bombardeos sobre una boda en Shan y una escuela en Magway",
+        "Dans: ASML y la MATCH Act",
+        "Al día: cuidado con las 'rebajas' de la Bolsa (Cinco Días); coyuntura tras el 29-N",
+        "FT: la UE estudia refinanciar la deuda del NGEU; la IA frena la compra de bufetes por el capital riesgo; Eli Lilly, 34.000 M$ en compras",
+        "Palabra del día: la regla de los dos meses al vender acciones con pérdidas"
+      ]
     }
   ]
 }
