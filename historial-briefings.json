@@ -3537,6 +3537,42 @@
         "FT: los mercados fuerzan la mano en 2027; relevo en el BoE; Panamá contra el impuesto al carbono marítimo",
         "Palabra del día: interés compuesto"
       ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "enviado_utc": "2026-12-01T06:40:00Z",
+      "tldr_ai_email_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AdHd5ScS6VE6RFEld6JFydQAI13168QAA",
+      "tldr_ai_fecha": "2026-11-30",
+      "tldr_email_fecha": "2026-11-30",
+      "nota": "Martes, disparado por API tras el correo de datos (06:32Z). MultiVersial, Klosh y Dans del 01/12 usados; TLDR/TLDR AI 30/11 usadas. Guardian 01/12 aún no había llegado: Mundo con web (BBC, EL PAÍS). The Trader 183 ya usado y Dinero Claro del martes aún sin llegar: Mercados y Finanzas omitidos. COMPOSIO_SEARCH retirado (410); Techmeme bloquea el sandbox.",
+      "titulares": [
+        "Seguimiento cripto: Anthropic publica resultados en retículos; CIRG: ataque cuántico 'galáctico' contra ML-KEM/ML-DSA; Cloudflare 73 % PQ; Mark Chen (OpenAI) frena matemáticas criptográficas",
+        "Seguimiento ciberataques con IA: Burnham sobre DWP, NCSC; Canadá desconecta servicio; FBI Countershift",
+        "China restringe exportación de robots, articulaciones integradas y software robótico",
+        "usb2shell: root en Linux vía USB (CVE-2026-98232)",
+        "Valve cancela el Steam Next Fest de febrero 2027",
+        "Seguimiento Nvidia-China: Nscale ~3.000 M$ con ByteDance y Tencent (6.000 GB300 en Indonesia)",
+        "Anthropic retrasa 6 semanas el preentrenamiento (Pace the Frontier Part 2); OpenAI 'People must remain in control'",
+        "OpenAI no cierra su ronda: 20.000 M$ a 1,25 billones (FT); Trainium fuera de AWS (MultiVersial)",
+        "Cursor pasa a ser Grok Build (Agents Window reescrito)",
+        "Mistral Clipstral (embeddings multimodales 1,24B, Apache 2.0)",
+        "AWS Quick Docs/Sheets/Slides para agentes",
+        "Radar: nvdriver (driver Rust clean-room Nvidia, HN 852)",
+        "Radar: Bel-0, Llama 3.1 8B bajo FHE a 1,7 tok/s",
+        "Radar: CrowdGPT, entrenamiento distribuido en PCs",
+        "Radar: concepto harness (guía Grootendorst, EmbodiedBrain, loop engineering)",
+        "Seguimiento: Sánchez dimite como líder del PSOE y no recoge el acta; gestora, Comité Federal 5/12",
+        "Feijóo-Abascal: 'mejor un buen acuerdo que uno rápido'; PNV pide abstención del PSOE",
+        "Bruselas aprueba el último pago NGEU con 7 de 148 compromisos incumplidos",
+        "Baja propia por menopausia incapacitante desde el 1/12",
+        "Estonia cierra la frontera con Rusia 6 meses",
+        "Líbano detiene a Bassam al-Hassan (armas químicas de Asad)",
+        "ONU: décima votación, Grynspan 11/15 con dos vetos; riesgo de interinidad",
+        "Dans: tu agente ha decidido que sabe más que tú",
+        "Al día: medidas económicas PP-Vox y cuenta ahorro vivienda; euríbor 3,314 % (Klosh)",
+        "FT: mineras -500.000 M$; reforma de infraestructura energética en EE. UU.; aranceles al champán y muro arancelario",
+        "Palabra del día: rebalancear una cartera"
+      ]
     }
   ]
 }
