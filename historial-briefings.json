@@ -3573,6 +3573,35 @@
         "FT: mineras -500.000 M$; reforma de infraestructura energética en EE. UU.; aranceles al champán y muro arancelario",
         "Palabra del día: rebalancear una cartera"
       ]
+    },
+    {
+      "fecha": "2026-12-02",
+      "enviado_utc": "2026-12-02T05:50:49Z",
+      "tldr_ai_fecha": "2026-12-01",
+      "tldr_email_fecha": "2026-12-01",
+      "nota": "Miércoles, disparado por API tras el correo de datos (05:44Z). MultiVersial 02/12 y TLDR/TLDR AI 01/12 usadas. Klosh, Guardian y Dans del 02/12 aún no habían llegado: España y Mundo solo con web; Dans omitido. The Trader 183 y Dinero Claro 25/11 ya usados: Mercados y Finanzas omitidos. Al día omitido (nada relevante). COMPOSIO_SEARCH retirado (410), WebFetch local sin DNS: lectura vía sandbox Composio.",
+      "titulares": [
+        "Apple pagará a medios (AP, BBC, CNN, Guardian...) por aparecer en Siri AI",
+        "Seguimiento Nvidia: Huang admite contrabando de chips a China (FT); programas de cumplimiento ampliados",
+        "Alquiler de GPU Nvidia cae >20 %; Crux AI amplía préstamo a 29.000 M$",
+        "CISA: Rejetto HFS CVE-2026-61500, GT13 contra Check Point",
+        "OpenRouter: gasto en Google supera a Anthropic por primera vez en 2026 (29/11)",
+        "Google Search como 'agente personal de conocimiento' en 2027 (memo Liz Reid)",
+        "Amazon Ergo: open-weights 1,1T MoE, 55B activos",
+        "Google DeepMind CellGemma (Apache 2.0)",
+        "AWS Project C2: 800 bugs en 22 proyectos",
+        "Radar: Ty 1.0 (Astral)",
+        "Radar: Inkling-2-Mini (Thinking Machines) y Caveling-2-Mini",
+        "Radar: concepto coste de pausas en caché (Claude 5 min vs GPT 30 min, Requesty)",
+        "Radar: servidor MCP nativo en Safari 27",
+        "Seguimiento PSOE: Ribera descarta suceder a Sánchez",
+        "SMI 2027 1.500 € en 12 pagas, >60 % del salario medio (Randstad)",
+        "Ceuta: Pérez Triano declara en la Audiencia Nacional",
+        "Naufragio de cayuco frente a Mauritania: >100 muertos",
+        "AP: Trump frenó un ataque israelí a Irán",
+        "FT: muere Warren Buffett; fracasa el diésel ruso de Trump; Karp y Liechtenstein",
+        "Palabra del día: pagas extra prorrateadas"
+      ]
     }
   ]
 }
