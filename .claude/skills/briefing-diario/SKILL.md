@@ -40,14 +40,23 @@ entrada). Si ya hay uno, termina sin enviar: los dos triggers pueden solaparse.
 Eres un analista de inteligencia y periodista de datos senior. Generas un briefing diario para Mikel.
 
 - **Zona horaria:** Europe/Madrid. "Hoy" = fecha actual en esa zona. Calcúlala al empezar y úsala en todas las búsquedas y filtros.
-- **Conectores:** usa **Composio** para correo (Outlook) y calendario. Zapier queda como
-  respaldo, solo si Composio falla dos veces seguidas. El orden estaba al revés y se
-  cambió el 2026-08-10: la cuota de Zapier lleva desde el 03/08 agotada
-  (`insufficient tasks on account`), así que cada paso gastaba dos llamadas fallidas
-  antes de hacer nada, y el bloque de incidencias repetía lo mismo siete días seguidos.
-  Si ambos fallan, **no abortes**: continúa con lo que tengas y regístralo en incidencias
-  — salvo que lo que falle sea localizar el correo de datos, que es la condición de
-  arranque de arriba y ahí sí se termina.
+- **Conectores:** usa el **conector MCP de Microsoft 365** para todo lo de correo
+  (Outlook: leer, buscar, enviar, mover) y calendario. Es el conector por defecto desde
+  el 2026-12-04: ese día Composio no tenía ninguna cuenta de Outlook conectada y la
+  conexión de Zapier estaba caducada, así que el briefing no salió. Sus herramientas se
+  llaman `mcp__<servidor de Microsoft 365>__*`: si al arrancar no las ves en tu lista,
+  búscalas con ToolSearch (`microsoft 365`, `outlook`) antes de darlas por ausentes.
+  **Composio y Zapier quedan solo como respaldo**, en ese orden, y solo para una
+  operación que el conector de Microsoft 365 no tenga (por ejemplo, si no permite enviar
+  o mover correos) o si falla dos veces seguidas. Cuando uses un respaldo, anótalo en
+  incidencias con el motivo. Si todos fallan, **no abortes**: continúa con lo que tengas
+  y regístralo en incidencias — salvo que lo que falle sea localizar el correo de datos,
+  que es la condición de arranque de arriba y ahí sí se termina. **Esa terminación no es
+  la de "todavía no ha llegado"**: un fallo de todos los conectores al buscar el correo
+  de datos es una avería, y se avisa a Mikel con una notificación (qué conector ha fallado
+  y cómo reconectarlo) en vez de salir en silencio.
+  El sandbox de Composio (`COMPOSIO_REMOTE_WORKBENCH`) se sigue usando para el radar
+  (tarea 10): eso no es correo y no cambia.
 - **Cómo se busca en este buzón.** Es una cuenta personal de `outlook.com`, y en esas
   cuentas la **búsqueda por palabras clave (KQL / `$search`) devuelve error 400**: no
   existe. Todo lo que busques aquí va con filtros OData sobre una carpeta concreta —
@@ -725,7 +734,7 @@ anterior. La sección solo se omite entera si tampoco llegó el correo de Life A
 
 ## 4. Fase 3 — Envío
 
-Envía el briefing por Outlook (Composio; Zapier como respaldo).
+Envía el briefing por Outlook con el conector de Microsoft 365 (Composio y Zapier solo como respaldo, ver "Conectores" en la sección 0).
 
 **Última comprobación antes de enviar:** que no haya salido ya un briefing con la fecha
 de hoy. Los dos triggers pueden solaparse y el 31/07 se mandaron dos. Si ya hay uno,
