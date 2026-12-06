@@ -3602,6 +3602,43 @@
         "FT: muere Warren Buffett; fracasa el diésel ruso de Trump; Karp y Liechtenstein",
         "Palabra del día: pagas extra prorrateadas"
       ]
+    },
+    {
+      "fecha": "2026-12-06",
+      "enviado_utc": "2026-12-06T09:35:00Z",
+      "tldr_ai_fecha": "2026-12-04",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACNncTGEAAAA=",
+      "tldr_email_fecha": "2026-12-04",
+      "nota": "Domingo, disparado por API tras el correo de datos (09:00Z). Sin briefings el 03-05/12 (fallo de conectores): se usan TLDR/TLDR AI 04/12, Klosh 04/12, The Trader 184 (03/12) y Dinero Claro 02/12. Conector Microsoft 365 para correo. España y Mundo con web (BBC, EL PAÍS). Fuentes nuevas en Newsletters: informe semanal de Life Assistant y 'la noche que llegó tarde'. FT solo titular+entradilla.",
+      "titulares": [
+        "Seguimiento cripto: comunicado conjunto Anthropic-OpenAI; NSA 02/12; bitcoin <51.000 $",
+        "Chrome dejará de confiar en CA con P-256 el 15/03/2027",
+        "Amazon-Blue Origin: 5.000 satélites, 120 lanzamientos New Glenn",
+        "Meta: 'constelación' de dispositivos con Muse, incluido uno tipo móvil",
+        "OpenAI por debajo de objetivos: 50.000 M$ anualizados (WSJ)",
+        "Cognition vale 78.000 M$",
+        "AWS MadPot: +800 % ataques a sistemas de IA",
+        "Qwen4-35B-A3B",
+        "MiniMax M4",
+        "MAI Transcribe 2.5",
+        "Radar: migración poscuántica en OpenSSH, Minisign 2, PQSB",
+        "Radar: concepto 'bitter lesson' de la memoria de agentes (Hatchery)",
+        "Radar: DESIGN.md / VoltAgent/awesome-design-md",
+        "Radar: Niko1221/Strata",
+        "Seguimiento PSOE: Comité Federal aprueba gestora de Armengol sin fecha de congreso",
+        "Caso Leire: Anticorrupción frena imputación de Sánchez; Consejo de Estado y aforamiento",
+        "Líneas rojas del PP con Vox; acto del Día de la Constitución",
+        "Ormuz: cae un F-16 de EE. UU.; cinco petroleros atacados",
+        "Israel mata a Nafiz Sabih, jefe militar de Hamás",
+        "Pakistán: ataque a la mina de Reko Diq",
+        "China probó un arma antimisiles desde el espacio (Shiyan-33)",
+        "Dans: sorpasso de eléctricos sobre gasolina en la UE y Musk/Škoda",
+        "Al día: hacinamiento, 9,5 % de hogares sobreocupados",
+        "FT: dólar en máximos; banqueros y riesgo de IA; Le Pen-Meloni",
+        "The Trader 184: bolsa supera a vivienda en patrimonio EE. UU.; coste guerra Irán 47.100 M$; Buffett 19,9 %",
+        "Dinero Claro: tu casa no siempre es la inversión que crees",
+        "Palabra del día: el diferencial de una hipoteca"
+      ]
     }
   ]
 }
