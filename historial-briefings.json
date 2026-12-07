@@ -3639,6 +3639,36 @@
         "Dinero Claro: tu casa no siempre es la inversión que crees",
         "Palabra del día: el diferencial de una hipoteca"
       ]
+    },
+    {
+      "fecha": "2026-12-07",
+      "enviado_utc": "2026-12-07T09:30:00Z",
+      "tldr_ai_fecha": "2026-12-04",
+      "tldr_email_fecha": "2026-12-04",
+      "nota": "Lunes (festivo en el calendario de clases), disparado por API tras el correo de datos (09:00Z). Sin MultiVersial ni Klosh del día. TLDR/TLDR AI 04/12 ya usadas. Guardian y Dans 07/12 usados. Pablo Gil 06/12 es promo de vídeo: Mercados y Finanzas omitidos. Conector Microsoft 365 para correo; radar y lectura web vía sandbox Composio.",
+      "titulares": [
+        "Seguimiento cripto: NSA estudia restringir investigación criptográfica con IA (Reuters/NYT)",
+        "Intel: fallo de Hyper-Threading en varias generaciones de Core sin arreglo",
+        "Reino Unido prohíbe pagar rescates de ransomware a organismos públicos (Plan Nacional de Ciberacción)",
+        "Reino Unido: marcha Pull the Plug, aviso MI6, Reynolds rechaza ley de IA; límite de velocidad de Amodei",
+        "Claude Code redacta informes de errores con tokens del usuario",
+        "Tencent HyMath + prueba anónima en Lean de resolución de singularidades",
+        "Google MedGemma 2 26B-A4B",
+        "Radar: concepto ICM / RinDig/icm-architect",
+        "Radar: thesysdev/openui + 'LLM UI smells'",
+        "Radar: andrewyng/openworker",
+        "Radar: ecdlp.live",
+        "PP-Vox abren negociación; Feijóo prefiere coalición; investidura difícil antes de Reyes",
+        "Junta Electoral rechaza reclamaciones 29-N, no se repite Melilla; PP pide no indultar",
+        "Detenido Sito Miñanco en Cambados",
+        "Eisenkot forma 'gobierno de emergencia'",
+        "Seguimiento Ormuz: F-16 derribado por fuego amigo",
+        "Se reanuda la búsqueda del MH370",
+        "Dans: Anthropic sale a bolsa, ¿quién pone precio al riesgo?",
+        "Al día: Hernández de Cos examen BCE; petróleo hacia 80 $ en 2027",
+        "FT: Fed dos subidas; Wall Street 23 h; pensiones de aportación definida colectiva",
+        "Palabra del día: apalancamiento"
+      ]
     }
   ]
 }
