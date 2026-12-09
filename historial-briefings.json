@@ -3706,6 +3706,38 @@
         "FT: contrabando de chips por Europa; fundición de cobre Glencore/First Quantum; crisis textil UE",
         "Palabra del día: qué hace el BCE"
       ]
+    },
+    {
+      "fecha": "2026-12-09",
+      "enviado_utc": "2026-12-09T06:40:00Z",
+      "tldr_ai_fecha": "2026-12-08",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACNyqtV4AAAA=",
+      "tldr_email_fecha": "2026-12-08",
+      "nota": "Disparado por API tras el correo de datos (05:55Z). MultiVersial, Klosh, TLDR/TLDR AI 08/12 y David Hurtado 09/12 usados. Guardian aún no había llegado; Dans sin artículo nuevo. Resto del mundo con Klosh + RSS BBC/EL PAÍS. radar.py funcionó tal cual. COMPOSIO_SEARCH sigue retirado (410). The Trader y Dinero Claro sin edición nueva: omitidos.",
+      "titulares": [
+        "HashiCorp: intrusión en sus sistemas de CI (HCSEC-2026-64)",
+        "Seguimiento Nvidia: acuerdo secreto con China por Mellanox (CBS) + acusación del DOJ contra Shao/Megaspeed y Liaw (Supermicro); Trump pidió el 50 %",
+        "Blue Origin: ronda de 10.000 M$, valoración >140.000 M$",
+        "Seguimiento cripto: Anthropic prohíbe criptoanálisis en su política de uso; ensayo de Paul Grubbs en contra",
+        "OpenRouter State of AI 2026: agentes 79 % de los tokens",
+        "Google Nano Banana 3",
+        "GitHub Copilot Fusion: n.º 1 en el Coding Agent Index de Artificial Analysis",
+        "OpenAI 'Astra Next' (GPT-6.3) en pruebas en Codex; teaser de Grok 4.8",
+        "Radar: HarnessTax (paper, 'impuesto del harness')",
+        "Radar: Google Anneal (verificación de Rust en Lean 4)",
+        "Radar: Decepticon (agente de red team autónomo)",
+        "Radar: Niantic Spatial Vega",
+        "Seguimiento PP-Vox: acuerdo antes del 23/12; Vox, entrar al Gobierno 'secundario'",
+        "Seguimiento Melilla: recursos de PP y Vox ante la JEC",
+        "AVE Madrid-Andalucía: venta de billetes retrasada al 17/12",
+        "Seguimiento AfD gobierna Sajonia-Anhalt (Siegmund, 44 votos)",
+        "Francia: Lecornu aprueba presupuestos por decreto, moción de censura",
+        "Reino Unido: Operación Pointer contra redes de sumisión química",
+        "David Hurtado: criptografía poscuántica explicada",
+        "Al día: recaudación récord del impuesto de sociedades; UE y almacenamiento de gas",
+        "FT: Trump Media y la apuesta en bitcoin; tipos altos hasta 2029; segundo choque chino",
+        "Palabra del día: el IBI"
+      ]
     }
   ]
 }
