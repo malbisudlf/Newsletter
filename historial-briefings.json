@@ -3738,6 +3738,42 @@
         "FT: Trump Media y la apuesta en bitcoin; tipos altos hasta 2029; segundo choque chino",
         "Palabra del día: el IBI"
       ]
+    },
+    {
+      "fecha": "2026-12-10",
+      "enviado_utc": "2026-12-10T07:10:00Z",
+      "tldr_ai_fecha": "2026-12-09",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACNyqtWgAAAA=",
+      "tldr_email_fecha": "2026-12-09",
+      "nota": "Trigger programado. MultiVersial, Klosh, Guardian y Dans del 10/12; TLDR/TLDR AI del 09/12 (solo Muse Ember, WAG, update-aware reasoning y Theta; el resto ya salió el 09/12); Dinero Claro 09/12 (seguros) usado. The Trader aún no había llegado. COMPOSIO_SEARCH sigue retirado (410): verificación abriendo páginas desde el workbench. radar.py OK.",
+      "titulares": [
+        "Seguimiento HashiCorp: acceso no autorizado en HCP Terraform, servicio suspendido",
+        "Cisco Secure Email Gateway RCE root (CVE-2026-131530) + FortiManager bypass explotado + .NET/IIS RCE",
+        "Seguimiento Nvidia: subpoena por Megaspeed en el 10-Q retrasado",
+        "UE designa a AWS y Azure gatekeepers DMA; LibreOffice casi 6 M descargas/mes",
+        "Microsoft (Brad Smith) pide ley de seguridad de IA en H1 2027",
+        "Amodei y Pachocki: del si frenar al cómo frenar",
+        "Seguimiento cripto: ensayo Soghoian, NYT cifra el ataque en cientos de millones a miles de millones",
+        "Meta: Muse en la UE + Muse Ember 1.1 (40,8 AA Index)",
+        "Anthropic Explore (artifacts compartidos)",
+        "WAG: estándar abierto de credenciales para agentes",
+        "Radar: Theta (modelo entrenado sobre pesos)",
+        "Radar: update-aware reasoning (OpenAI)",
+        "Radar: Hindsight (memoria de agentes, +1.573 estrellas)",
+        "Radar: Universal Brain Model (Meta)",
+        "Sánchez-Feijóo reunión lunes 14; Disenso pide coalición PP-Vox",
+        "Recursos de Vox contra voto CERA paralizan credenciales",
+        "Supremo confirma absolución de Dani Alves",
+        "Seguimiento AfD: plan de 100 días de Siegmund",
+        "Seguimiento Israel: Knéset vota gobierno de Eisenkot con apoyo ultraortodoxo",
+        "Hutíes atacan la Kingdom Tower de Riad (13 heridos)",
+        "Copernicus: noviembre, primer mes +2 °C",
+        "Dans: Se ruega una catástrofe (para poder legislar)",
+        "Santander: ERE de 2.308 en su filial tecnológica",
+        "FT: la Fed sube tipos; EE. UU. presiona a navieras en Ormuz; riesgo de cierre del Gobierno",
+        "Término: interés compuesto aplicado a las comisiones",
+        "Dinero Claro: qué seguros necesitamos"
+      ]
     }
   ]
 }
