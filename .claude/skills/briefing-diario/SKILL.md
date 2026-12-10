@@ -286,7 +286,7 @@ sin base, o publicar dos veces la misma edición.
 5. bis. **Web — España y Resto del mundo.** Si Klosh o Guardian no han llegado (todos los
    fines de semana), busca en web lo que falte para cubrir el mínimo de cada bloque.
 6. **Life Assistant.** El correo que ya localizaste en la Fase 0: léelo entero ahora.
-   - Formato: texto plano, con secciones marcadas por `##` — `AGENDA DE HOY`, `CLASES DE HOY`, `ENTREGAS`, `CLIMA`, `UBICACIÓN`, `SALUD`, `ENTRENAMIENTO PERSONAL`, `ECONOMÍA — TITULARES`, `FINANCIAL TIMES — TITULARES`, `TÉRMINO ECONÓMICO DEL DÍA`.
+   - Formato: texto plano, con secciones marcadas por `##` — `AGENDA DE HOY`, `CLASES DE HOY`, `ENTREGAS`, `CLIMA`, `PRE-MORTEM DEL DÍA` (si está encendido), `UBICACIÓN`, `SALUD`, `ENTRENAMIENTO PERSONAL`, `ECONOMÍA — TITULARES`, `FINANCIAL TIMES — TITULARES`, `TÉRMINO ECONÓMICO DEL DÍA`.
    - **`ECONOMÍA — TITULARES`** trae titulares de economía en crudo, cada uno con su
      medio, su hora, un extracto y el enlace. Vienen ya acotados a las últimas horas y
      **sin los que salieron en el correo anterior**: no hace falta que compruebes
@@ -301,6 +301,13 @@ sin base, o publicar dos veces la misma edición.
      abrir el enlace con tus herramientas, úsalo para dar contexto; si te sale el muro de
      pago (tú no tienes su sesión), trabaja con titular y entradilla y enlaza igual. Una
      fuente con `CAÍDA` o `0 titulares` va a incidencias, igual que en economía.
+   - **`PRE-MORTEM DEL DÍA`** (desde el 2026-12-10, solo si el backend lo tiene encendido)
+     trae hasta cinco puntos donde el día se puede romper (no llega a una cita, entreno
+     sin recuperar, lluvia en su rato fuera, sin hueco para comer, algo prometido para
+     hoy…), cada uno con su probabilidad, su impacto y el porqué, y **un contraataque** ya
+     redactado como pregunta. No los recalcules ni añadas riesgos que no vengan: el motor
+     es determinista y lo que no pudo mirar lo dice en `Sin mirar`. Si la sección llega
+     como avería, va a incidencias. Si no llega, el bloque se omite sin más.
    - **`TÉRMINO ECONÓMICO DEL DÍA`** trae UNA palabra (interés compuesto, euríbor,
      base de cotización...) y, entre paréntesis, los dos términos de los días
      anteriores. Viene sin definición a propósito: la explicación la escribes tú.
@@ -719,6 +726,14 @@ anterior. La sección solo se omite entera si tampoco llegó el correo de Life A
 
 - **[Título]** — vence hoy / mañana / en N días.
 - (omite el bloque si no hay ninguna dentro de plazo)
+
+**🧯 Qué puede salir mal hoy**
+
+- Solo si el correo trae `PRE-MORTEM DEL DÍA` con algún punto. Una viñeta por riesgo, en
+  orden: la hora, qué se rompe en media línea y el contraataque **como pregunta** («¿Le
+  retraso la gestoría a las 11:30?»). Mikel lo aprueba diciéndoselo a Jarvis; tú no
+  ejecutas nada. Si hay `Sin mirar`, una línea final en cursiva con lo que no se miró.
+- (omite el bloque si no hay sección o viene sin puntos)
 
 **💤 Estado físico**
 
