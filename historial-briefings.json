@@ -3774,6 +3774,43 @@
         "Término: interés compuesto aplicado a las comisiones",
         "Dinero Claro: qué seguros necesitamos"
       ]
+    },
+    {
+      "fecha": "2026-12-11",
+      "enviado_utc": "2026-12-11T07:30:00Z",
+      "tldr_ai_fecha": "2026-12-10",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACNyqtXMAAAA=",
+      "tldr_email_fecha": "2026-12-10",
+      "nota": "Trigger programado. MultiVersial, Klosh, Guardian, Dans y David Hurtado del 11/12; TLDR/TLDR AI del 10/12; The Trader 185 (10/12) usado. Dinero Claro sin edición nueva. Sueño de la noche desde el correo 'la noche que llegó tarde'. Redirecciones de Substack resueltas desde el workbench (substack.com bloqueado en el entorno). radar.py OK.",
+      "titulares": [
+        "GitLab 19.2+: prompt injection oculta en todas las instancias (glab)",
+        "EE. UU.: restricciones globales a chips en la ley de defensa; ASML y Europa se oponen",
+        "Seguimiento Nvidia: Huang a 1 $, acciones a directivos, 'catástrofe de contrainteligencia'",
+        "Google: primer ordenador cuántico on-premise en el MIT",
+        "Nscale: pausa campus de Anthropic, renuncia a Anyscale, retrasa IPO",
+        "OpenAI: intervenciones contra violencia en ChatGPT (Tumbler Ridge)",
+        "Anthropic: el preentrenamiento contribuye a la desalineación",
+        "Gemini Transcribe 1 y Transcribe Live 1",
+        "Agente de Gemini en Workspace + minis, con Claude y OpenAI",
+        "Midjourney V9",
+        "Radar: Qwen-SVG",
+        "Radar: ZAYA1.5-8B-Diffusion",
+        "Radar: context-mode",
+        "Radar: Cloudflare security-audit skill v2",
+        "PP-Vox avanzan programa, coalición sin decidir",
+        "UE aplaza presupuesto 2028-2034 a enero a petición de Sánchez",
+        "Seguimiento caso Leire: Pedraz cita a Dolset, Leire Díez y Cerdán",
+        "Inés Fernández-Ordóñez, primera directora de la RAE",
+        "Seguimiento Israel: Eisenkot investido 58-50",
+        "Putin: sigue la guerra y refuerza Kaliningrado",
+        "Red iraní detrás de planes de atentado en Europa",
+        "Dans: ¿Quién le ha dado al agente permiso para cambiar las reglas?",
+        "David Hurtado: Tinta Manuscrita, tipografía hecha por IA",
+        "Al día: 60 % con convenio pierde poder adquisitivo; vivienda +10,5 % en capitales",
+        "FT: reacción a la Fed; tregua EE. UU.-China y Nvidia alquila chips; no bancos sistémicos",
+        "Término: espiral precios-salarios",
+        "The Trader 185: bitcoin <41.000 $; oro -33 % y China 2.455 t; empleo extranjero España; vivienda EE. UU."
+      ]
     }
   ]
 }
