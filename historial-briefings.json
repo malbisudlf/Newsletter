@@ -3811,6 +3811,42 @@
         "Término: espiral precios-salarios",
         "The Trader 185: bitcoin <41.000 $; oro -33 % y China 2.455 t; empleo extranjero España; vivienda EE. UU."
       ]
+    },
+    {
+      "fecha": "2026-12-12",
+      "enviado_utc": "2026-12-12T08:00:00Z",
+      "tldr_ai_fecha": "2026-12-11",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACNyqtX0AAAA=",
+      "tldr_email_fecha": "2026-12-11",
+      "nota": "Sábado. Sin MultiVersial, Klosh ni Guardian (cadencia). España y Mundo con RSS (EL PAÍS, El Mundo, Europa Press, BBC). TLDR/TLDR AI 11/12 y Dans 12/12 usados. The Trader y Dinero Claro sin edición nueva. FT/Bloomberg bloqueados: titular+entradilla. radar.py OK (con .get en points). Conector Microsoft 365.",
+      "titulares": [
+        "Black Hat Europe: sistemas fronterizos de 6 países exponen pasaportes de líderes y Altman",
+        "Seguimiento NemesIIS (CVE-2026-142748): explotación masiva, >3.000 servidores",
+        "PostHog: intrusión, 329 claves de IA robadas",
+        "Seguimiento Nvidia: conserva la propiedad de equipos en nubes extranjeras e inspecciones",
+        "Discord Phoenix: cliente en Rust, adiós Electron",
+        "TRACE Act (H.R. 11301) y polémica sobre Anthropic",
+        "Anthropic AI R&D Risk Update: riesgo 'incierto'; Amodei persona del año TIME",
+        "Seguimiento cripto: carta de criptógrafos a Anthropic y OpenAI",
+        "SpaceX Colossus 3 aprobado (50.000 M$, 6 GW)",
+        "Seguimiento: GPT-6.3 Astra lanzado",
+        "Perplexity: navegador en Agent API",
+        "Nvidia: 72 datasets de Nemotron en HF",
+        "Radar: MiniMax Code (harness, arXiv 2612.13801)",
+        "Radar: Crush v1.0",
+        "Radar: TensorFlow en modo mantenimiento",
+        "Radar: zed-industries/gpui",
+        "Puigdemont vuelve a Cataluña",
+        "Choque Gobierno-PP por sanciones UE a Delcy Rodríguez",
+        "Ceuta: político anexionista marroquí identificado en la frontera (julio)",
+        "Seguimiento Melilla: JEC desestima recursos",
+        "Treguas navideñas Rusia-Ucrania; 29 muertos (bus Zaporiyia, coche bomba Kiev)",
+        "EE. UU.: Senado evita cierre hasta 19 de marzo",
+        "Dans: Lleno, por última vez (gasolineras)",
+        "Al día: funcionarios +4,5 % en 2027",
+        "FT: petróleo mínimos 4 meses; Bessent; brechas Ryanair/Jet2/Wizz",
+        "Término: préstamo personal frente a crédito al consumo"
+      ]
     }
   ]
 }
