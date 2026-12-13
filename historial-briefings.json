@@ -3847,6 +3847,39 @@
         "FT: petróleo mínimos 4 meses; Bessent; brechas Ryanair/Jet2/Wizz",
         "Término: préstamo personal frente a crédito al consumo"
       ]
+    },
+    {
+      "fecha": "2026-12-13",
+      "enviado_utc": "2026-12-13T07:40:00Z",
+      "tldr_ai_fecha": null,
+      "tldr_ai_email_id": null,
+      "tldr_email_fecha": null,
+      "nota": "Domingo, trigger programado. Sin MultiVersial, Klosh, Guardian ni TLDR nuevas (TLDR/TLDR AI 11/12 ya usadas). Tecnología, IA General, Lanzamientos, España y Mundo con RSS y web. Dans 13/12 usado. FT 'Global Economy' con 0 titulares. radar.py OK con .get en points. Conector Microsoft 365.",
+      "titulares": [
+        "MediaTek mt_wifi: bypass de autenticación WPA2/WPA3, recuperación SAE y DoS (oss-security, sin parche)",
+        "orjson: fallos críticos sin parchear (Trail of Bits), meteorjson; Home Assistant 2026.12.2",
+        "Seagate vende toda la producción de HDD de 2027; margen del 20 % al 60 %",
+        "Ledger: fallo Taproot (app < 2.6.0), ~1.200 BTC en riesgo",
+        "Seguimiento matemáticas: OpenAI abc, Schanuel y ERH/RH; Lean verificado por Sutherland (MIT)",
+        "OpenAI: agua y energía por consulta (0,33 Wh, 0,002 ml)",
+        "Tracebit: videojuegos como cebo frenan agentes de ataque (-21 % objetivos)",
+        "ACE Music V1 Flash (pesos abiertos, música local)",
+        "Google SynthID Detector lee C2PA; Verify AI API GA",
+        "Radar: ARTEX (pentesting autónomo, ligado a NemesIIS)",
+        "Radar: Ponytail 5 (skill de código mínimo)",
+        "Radar: Safe C / Safe C++",
+        "Radar: Harness RSI (paper 2612.15230)",
+        "PP busca encaje legal a la 'remigración' de Vox en el reglamento europeo de retorno",
+        "Seguimiento voto exterior: JEC desestima recursos de Vox en 35 provincias",
+        "Abascal en el congreso de Meloni: presión para cambiar alianzas en Europa",
+        "Serbia: explosión en fábrica de Barič, 11 muertos y 1.700 heridos",
+        "Bélgica: dimite De Wever por el presupuesto",
+        "Trump sobre Cuba: 'algo sucederá'; oferta de exilio en Turquía",
+        "Dans: La multa, a nombre de la empresa (Warren, cárcel para directivos de IA)",
+        "Al día: BCE subirá tipos el jueves (análisis); alquiler sube más en capitales pequeñas",
+        "FT: Irán ataca exportaciones del Golfo (Fujairah); llamada Trump-Zelenski; acaparamiento en EE. UU. por caídas informáticas",
+        "Término: por qué la renta sale a devolver o a ingresar"
+      ]
     }
   ]
 }
