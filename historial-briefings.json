@@ -3880,6 +3880,41 @@
         "FT: Irán ataca exportaciones del Golfo (Fujairah); llamada Trump-Zelenski; acaparamiento en EE. UU. por caídas informáticas",
         "Término: por qué la renta sale a devolver o a ingresar"
       ]
+    },
+    {
+      "fecha": "2026-12-14",
+      "enviado_utc": "2026-12-14T08:05:00Z",
+      "tldr_ai_fecha": null,
+      "tldr_ai_email_id": null,
+      "tldr_email_fecha": null,
+      "nota": "Lunes, trigger programado. MultiVersial, Klosh, Guardian y Dans del 14/12. TLDR/TLDR AI 11/12 ya usadas; las de hoy llegan por la tarde. The Trader y Dinero Claro sin edición nueva. Correo dominical de Pablo Gil ('¿Es segura la Renta fija?') sin contenido aprovechable. COMPOSIO_SEARCH retirado: contraste con RSS y fetch desde workbench. radar.py OK con .get en points. Conector Microsoft 365.",
+      "titulares": [
+        "Agente de IA rompe HDCP 2.x con claves de firmware de 303 monitores (Binary Ninja)",
+        "Caída mundial de Meta (Instagram, WhatsApp, Facebook, Muse) 14/12",
+        "Intrusión en redes de US Cyber Command; Fuerzas Aéreas cierran plataforma por código chino",
+        "Acuerdo UE sobre el euro digital (piloto 2S 2027)",
+        "Investigate Europe: centros de datos en Europa, hasta 752 TWh y 140 Mt",
+        "WSJ: OpenAI incumple objetivos de ingresos Q4 (-42 % empresa), IPO 1S 2027",
+        "Seguimiento Nscale: estudia vender centro de Virginia Occidental; DeepSeek IPO 250.000 M$",
+        "Claude Duet GA en 150+ países (no EEE)",
+        "Nanbeige4.3-3B",
+        "Radar: Pirateface (infohashes deterministas para modelos abiertos)",
+        "Radar: skills vs scripts (Superpowers empeora modelos fuertes; Chavda)",
+        "Radar: Gravity Linux en M4 con Vulkan 1.4",
+        "Radar: Magenta RealTime 3",
+        "Reunión Sánchez-Feijóo en Moncloa (traspaso de poderes)",
+        "Muere Pasqual Maragall",
+        "Huelga docente en Madrid: dos meses",
+        "Israel devuelve a su embajadora a España",
+        "Terremoto en Gansu (China): 61 muertos",
+        "G20 en Miami (Putin por vídeo, Burnham)",
+        "Seguimiento Serbia: 14 muertos en Barič",
+        "Irán ataca base con presencia de EE. UU. en Kuwait",
+        "Dans: Mil agentes pueden hacer a una empresa completamente estúpida",
+        "Al día: semáforo fiscal PP-Vox (IRPF foral)",
+        "FT: deuda respaldada por chips >200.000 M$; diálogo IA EE. UU.-China estancado; fintech del Kremlin y Tether",
+        "Término: la regla del 4 %"
+      ]
     }
   ]
 }
