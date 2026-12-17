@@ -3983,6 +3983,44 @@
         "FT: Trump-Xi sin sustancia (SMIC, H3C, tierras raras); supercycle capex Asia; ONU SG interino",
         "Término: modelo 720"
       ]
+    },
+    {
+      "fecha": "2026-12-17",
+      "enviado_utc": "2026-12-17T06:40:00Z",
+      "tldr_ai_fecha": "2026-12-16",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOFOWhIAAAA=",
+      "tldr_email_fecha": "2026-12-16",
+      "nota": "Jueves, disparo por API tras el correo de datos (07:01). MultiVersial y Dans del 17/12; TLDR/TLDR AI 16/12 (Gemini Decision 2 ya usado ayer). Klosh y Guardian no habían llegado: España y Mundo con RSS y web. Dinero Claro (16/12, impuestos) usado. The Trader sin edición nueva al redactar. Francia-Meta 275 M€ y Nvidia 4 chips (MultiVersial) sin verificar, no publicados. WebFetch sin DNS; verificación desde workbench. radar.py OK con .get en points. Conector Microsoft 365.",
+      "titulares": [
+        "Dirty Wrap CVE-2026-145930 (Linux kTLS root desde 4.20)",
+        "Redis: intrusión vía GitHub Actions, 8,4 MB de 26 bases de datos",
+        "Allstate: ciberataques con IA desde 18/11; Seguimiento Mercor (Anthropic suspende)",
+        "Fin de Anna's Archive",
+        "Canadá aprueba C-22; Windscribe se va",
+        "iOS CVE-2026-86990 cámara sin permiso (corregido en 27.2)",
+        "OpenAI propone agencia federal e internacional de IA; Amazon y Microsoft al acuerdo voluntario",
+        "Anthropic Economic Index diciembre",
+        "Desvío de chips Nvidia a China: Comercio no actuó (WSJ/CBS)",
+        "Gemini Titanium",
+        "Gemini Live Duplex 1 + Lyria 4",
+        "Meta Muse Ember 1.1, Muse Video 2 e Image 2",
+        "Radar: Opensky (alternativa a Skydive)",
+        "Radar: concepto modelos de decisión (Nemotron 3.5 Decision, OpenRouter Decisions API)",
+        "Radar: I don't want your Claude output (workslop)",
+        "Radar: Seguimiento Beal (OpenAI) y Alpöge-Claude (Sutherland, carta Lozano-Robledo)",
+        "Fiscalía Europea pide suplicatorio de Buxadé",
+        "Seguimiento Kitchen: Fiscalía sopesa no pedir prisión; PSOE recurso",
+        "Reabre AVE Andalucía-Madrid tras Urda",
+        "TC: pérdida de objeto amparos Puigdemont, Comín, Puig; Seguimiento sanciones Delcy hasta 31/01",
+        "Trump veta ley Epstein II",
+        "Cuatro cascos azules nepalíes muertos en el Golán",
+        "Mayor canje de prisioneros Rusia-Ucrania; UE prorroga sanciones 36 meses",
+        "Dans: Su ciberataque es importante para nosotros",
+        "Al día: Seguimiento BCE sube al 2,75 %; escudo energético un mes",
+        "FT: bancos 2,2 billones por desregulación; Drahi pierde Optimum; Golfo e Irán",
+        "Término: interés simple",
+        "Finanzas personales (Dinero Claro): sueldo bruto vs neto"
+      ]
     }
   ]
 }
