@@ -4021,6 +4021,43 @@
         "Término: interés simple",
         "Finanzas personales (Dinero Claro): sueldo bruto vs neto"
       ]
+    },
+    {
+      "fecha": "2026-12-18",
+      "enviado_utc": "2026-12-18T07:55:00Z",
+      "tldr_ai_fecha": "2026-12-17",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOFOWh0AAAA=",
+      "tldr_email_fecha": "2026-12-17",
+      "nota": "Viernes, disparo por API tras el correo de datos (07:35). MultiVersial (llegó 17/12 22:43), Klosh, Guardian y Dans del 18/12; TLDR/TLDR AI 17/12 (cabeceras ya usadas ayer, solo piezas secundarias). The Trader nº186 (17/12) usado. Dinero Claro sin edición nueva. radar.py: HN falla con KeyError 'points', reintentado con .get. Verificación desde workbench. Conector Microsoft 365.",
+      "titulares": [
+        "AEAT: consultas masivas no autorizadas vía modelo 289 (4-9 dic)",
+        "TikTok multa DSA 1.907 M€",
+        "Google 1.000 M$ FTC COPPA (Gemini menores)",
+        "Apple recorta venta de Vision Pro (3/269 tiendas)",
+        "Keycloak CVE-2026-127227 y fuga de autocompletado de 1Password",
+        "Anthropic 17.000 M$ deuda para chips Nvidia; OpenAI resistencia bancos crédito 5.200 M$",
+        "HSBC prohíbe agentes de IA de terceros",
+        "Epoch AI inference scaling 4,5 M$ (6 problemas Erdős)",
+        "Mistral 5 Nano y Flash (NemoChonk)",
+        "Claude Conjectures (100 M$ becas)",
+        "Cognition compra Zellic y V12",
+        "Radar: Relic-Y2K (modelos point-in-time)",
+        "Radar: Seguimiento adiós Electron — OpenCode 2.6 en Rune",
+        "Radar: Magnolia CA post-cuántica (MTC)",
+        "Radar: Own Your Phone",
+        "Seguimiento Buxadé: UDEF 10 h en sede de Vox",
+        "Seguimiento traspaso: reunión Gobierno-PP-Vox (80 min)",
+        "Detenido Óscar Freire",
+        "Seguimiento Epstein: Congreso tumba veto (415-5, 98-1)",
+        "Burnham plan 10 años, abolir Lores; Palacio pide garantías",
+        "Ormuz: petroleros contra minas, 8 atacados en 24 h",
+        "Filipinas destituye a Sara Duterte",
+        "Dans: Para descargar un modelo, identifíquese",
+        "Al día: deuda pública 1,77 billones; billetes de avión +20 % 2027",
+        "FT: presupuesto Francia Lecornu; rally Nasdaq; BP Meg O'Neill",
+        "Término: diversificación",
+        "Mercados (The Trader 186): neoclouds, Fed 4,00-4,25 % y morosidad, sabotajes rusos, fiscalidad trabajo vs capital"
+      ]
     }
   ]
 }
