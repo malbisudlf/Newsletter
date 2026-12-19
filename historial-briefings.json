@@ -4058,6 +4058,38 @@
         "Término: diversificación",
         "Mercados (The Trader 186): neoclouds, Fed 4,00-4,25 % y morosidad, sabotajes rusos, fiscalidad trabajo vs capital"
       ]
+    },
+    {
+      "fecha": "2026-12-19",
+      "enviado_utc": "2026-12-19T08:05:00Z",
+      "tldr_ai_fecha": "2026-12-18",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOFOWiUAAAA=",
+      "tldr_email_fecha": "2026-12-18",
+      "nota": "Sábado, disparo por API tras el correo de datos (07:42 UTC). Sin Klosh, Guardian ni MultiVersial (fin de semana): España y Mundo con búsqueda web. TLDR/TLDR AI 18/12 (cabeceras Mistral 5 y Conjectures ya usadas ayer). Dans del 19/12. The Trader y Dinero Claro sin edición nueva. radar.py OK sin cambios. Pre-mortem sin puntos. Conector Microsoft 365.",
+      "titulares": [
+        "Seguimiento Redis: cuentas GitHub secuestradas alcanzan clave de firma APT",
+        "CockroachDB cierra el código de versiones nuevas (IA)",
+        "NYC ley de reparto de Amazon",
+        "Seguimiento Anna's Archive: offline, ATor y Swarmholler",
+        "Anthropic bloquea investigación de preentrenamiento en el próximo Opus",
+        "Nvidia: reparto de ingresos, primeros 5 $/GPU-hora Vera Rubin",
+        "PR de agentes: 13,7 % arreglos vs 7 % humanos",
+        "Gemini Helium",
+        "GPT-Live-1.2 full-duplex vídeo",
+        "Thinking Machines Inkling Interaction (preview)",
+        "Radar: Anthropic Rattle y tres bugs en su parser verificado",
+        "Radar: Seguimiento Mistral 5 — chonk.cpp en RTX 3090",
+        "Radar: skills/plugins oficiales en GitHub Trending (mattpocock, openai/plugins, gemini-skills, cinetic)",
+        "Radar: AASIST4 detección de deepfakes de voz",
+        "Seguimiento traspaso: 2.200 páginas a PP y Vox",
+        "Pedraz investiga Ley de Nietos en consulado de México",
+        "ONU: retirada escalonada de UNIFIL en 2027",
+        "India: explosión en mina Chinakuri, 42 muertos",
+        "Dans: Y si los datos no confirman mis hipótesis, me los invento",
+        "Al día: hipotecas -19,6 % octubre y alquiler >40 % salario; congelación cuota autónomos",
+        "FT: Attal y pensiones; valoración de Anthropic; KCom a acreedores",
+        "Término: finiquito e indemnización"
+      ]
     }
   ]
 }
