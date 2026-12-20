@@ -4090,6 +4090,39 @@
         "FT: Attal y pensiones; valoración de Anthropic; KCom a acreedores",
         "Término: finiquito e indemnización"
       ]
+    },
+    {
+      "fecha": "2026-12-20",
+      "enviado_utc": "2026-12-20T09:25:00Z",
+      "tldr_ai_fecha": null,
+      "tldr_ai_email_id": null,
+      "tldr_email_fecha": null,
+      "nota": "Domingo, disparo por API tras el correo de datos (09:00 UTC). Sin MultiVersial, Klosh ni Guardian; TLDR 18/12 ya usada: secciones 1, 2, España y Mundo con búsqueda web. Dans del 20/12. David Hurtado solo autopromoción (omitido). The Trader/Dinero Claro ya usados. Fuente nueva: Life Assistant informe semanal. radar.py necesita h.get('points'). Envío vía Microsoft 365.",
+      "titulares": [
+        "1Password retira Linux corporativo tras brecha por entrevista falsa",
+        "Konami Style: brecha de hasta 2,24 M cuentas desde 2003",
+        "Apple retrasa Siri Recap y Live Rewind (privacidad, New Hampshire)",
+        "Seguimiento Anthropic: rebelión en HN por bloqueos bio de Opus 5.5 y licencia MITNC",
+        "Fiscales generales de 4 estados demandan evaluación independiente de modelos de alto riesgo",
+        "Seguimiento: OpenAI demuestra la parte del rango de BSD, verificada por Sutherland",
+        "Meta Muse Glimmer 1.5 30B Apache 2.0",
+        "Prime Intellect INTELLECT-4",
+        "Gemini Computer Use gratis en Mac",
+        "Radar: Anarlog (fastrepl), notas de reuniones local-first",
+        "Radar: ARC-AGI-3D benchmark",
+        "Radar: Apple FLiTo image-to-3D",
+        "Radar: Don't pay Claude API rates (Lukas Schwab)",
+        "Borrasca Diane: olas de 8-12 m en el Cantábrico",
+        "Indulto García Ortiz pendiente del Consejo del 21/12",
+        "PP y Vox sin acuerdo antes de las Cortes del 23/12",
+        "Israel: mayor protesta contra el Gobierno de Eisenkot, 43 policías heridos",
+        "Francia: 73.000 en protestas por el coste de la vida",
+        "Dron hutí alcanza empresa de gas en Yeda",
+        "Dans: ¿Quién le pasa la ITV a la inteligencia artificial?",
+        "Al día: pensiones +3,5 % 2027 y nueva fórmula; estafas con datos robados",
+        "FT: IA y recaudación europea; fondos soberanos y propiedad en UK; cómo resiste Irán",
+        "Término: estanflación"
+      ]
     }
   ]
 }
