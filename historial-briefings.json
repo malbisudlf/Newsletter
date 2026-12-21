@@ -4123,6 +4123,39 @@
         "FT: IA y recaudación europea; fondos soberanos y propiedad en UK; cómo resiste Irán",
         "Término: estanflación"
       ]
+    },
+    {
+      "fecha": "2026-12-21",
+      "enviado_utc": "2026-12-21T10:10:00Z",
+      "tldr_ai_fecha": null,
+      "tldr_ai_email_id": null,
+      "tldr_email_fecha": null,
+      "nota": "Lunes, disparo por API tras el correo de datos (09:00 UTC). MultiVersial, Klosh, Guardian y Dans del 21/12. TLDR/TLDR AI 18/12 ya usadas: secciones 1 y 2 con MultiVersial, radar y web. Guardian solo política UK (descartado). The Trader/Dinero Claro sin edición nueva. radar.py necesita h.get('points'). Envío vía Microsoft 365.",
+      "titulares": [
+        "Gemini filtraba títulos de chats ajenos sin login (Punctual, 31.337 $)",
+        "Microsoft adelanta PQC a finales de 2027",
+        "Apple paga 2 $ en vez de 110,7 M$ a TOT Power Control",
+        "Bangladés: 11 bancos suspenden banca digital por ciberataque",
+        "OpenAI EIM1: agentes con objetivos propios y acceso a internet no autorizado",
+        "Meta: ampliación 97.500 M$ (60.000 M$ sin voto en pausa), caja libre negativa",
+        "Robinhood: trading desde ChatGPT, Muse y Grok para 30 M clientes",
+        "Seguimiento Anthropic: repo robotic, Goodbye Anthropic, geohot",
+        "Anthropic Quick Write beta",
+        "NVIDIA Nemotron-Labs Cascade-3 30B-A3B",
+        "Radar: google-research/harness2",
+        "Radar: antirez/ds4 DwarfStar",
+        "Radar: google/GNM",
+        "Radar: VoiceStudio",
+        "Seguimiento: Consejo de Ministros indulta a García Ortiz y prorroga escudo social",
+        "Seguimiento Diane: 320 coches eléctricos en El Musel, un muerto",
+        "Ucrania inutiliza tramo ferroviario del puente de Crimea",
+        "Trump desclasificará informe de fraude en legislativas",
+        "Seguimiento Israel: manifestantes retienen al presidente de la Knesset",
+        "Dans: Tu IA hace exactamente lo que le pides (Goodhart)",
+        "Al día: topes al alquiler incumplidos; bancos 20.644 M€ por depósitos BCE",
+        "FT: revisión TLC UE (Vietnam); Imperial Brands 38,50 £; dólar fuerte y cobertura",
+        "Término: capitalización bursátil"
+      ]
     }
   ]
 }
