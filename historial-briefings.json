@@ -4156,6 +4156,41 @@
         "FT: revisión TLC UE (Vietnam); Imperial Brands 38,50 £; dólar fuerte y cobertura",
         "Término: capitalización bursátil"
       ]
+    },
+    {
+      "fecha": "2026-12-22",
+      "enviado_utc": "2026-12-22T06:35:00Z",
+      "tldr_ai_fecha": "2026-12-21",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOT272wAAAA=",
+      "tldr_email_fecha": "2026-12-21",
+      "nota": "Martes, disparo por API tras el correo de datos (06:01 UTC). MultiVersial y Dans del 22/12; TLDR/TLDR AI 21/12 (cabeceras ya usadas 19-21/12, solo piezas secundarias). Klosh y Guardian no habían llegado: España y Mundo con web. The Trader y Dinero Claro sin edición nueva. radar.py OK con .get en points. Envío vía Microsoft 365.",
+      "titulares": [
+        "Export Controls Modernization Act 331-0; China convoca a CXMT y YMTC",
+        "LeaderboardCoup: 9.100 skills maliciosas en skills.sh (JFrog)",
+        "CoreWeave pierde 709 M$, intereses 846 M$",
+        "Amazon 5.000 gafas IA en reparto; robot Sprout 50.000 $",
+        "FT: Anthropic espera automejora recursiva para verano 2027",
+        "Muse Interests: preferencias de compra a Instagram/Facebook por defecto",
+        "Neel Nanda deja DeepMind; OpenAI devuelve seguridad a Mark Chen",
+        "Claude Opus 5.6 y Sonnet 5.6 + falsos positivos de salvaguardas",
+        "OpenAI Voyager y GPT-Ada (física)",
+        "Kimi K3.2 Flash",
+        "Google Antigravity móvil",
+        "Radar: commontraces",
+        "Radar: Pi Roam",
+        "Radar: OpenHack (y garak)",
+        "Radar: Bun 1.5 AOT, Claude Code -40 % memoria",
+        "Seguimiento: PP y Vox reparten Mesas antes de Cortes 23/12",
+        "Diputación Permanente: pensiones 3,5 %, transporte, impuesto banca",
+        "Agresor de Mazón a disposición judicial",
+        "ONU: Catherine Pollard secretaria general provisional",
+        "IRGC promete romper bloqueo; Farahani armas químicas",
+        "Ucrania 100 km² operación Vivaldi (DeepState 78)",
+        "Dans: Perder el tiempo… por fin!",
+        "Al día: España un tercio del gasto energético europeo; euro digital vs Bizum",
+        "FT: euro peor año en una década; Icahn; Zucman",
+        "Término: PIB"
+      ]
     }
   ]
 }
