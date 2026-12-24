@@ -4227,6 +4227,40 @@
         "FT: AIE sombra larga; capex frena; ganadores y perdedores 2026",
         "Término: sistema de amortización francés"
       ]
+    },
+    {
+      "fecha": "2026-12-24",
+      "enviado_utc": "2026-12-24T09:40Z",
+      "tldr_ai_fecha": "2026-12-23",
+      "tldr_ai_email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOW9wwUAAAA=",
+      "tldr_email_fecha": "2026-12-23",
+      "nota": "Jueves (Nochebuena), disparo por API tras el correo de datos (09:00 UTC). Sin MultiVersial ni Klosh (vacaciones hasta 7/1); Guardian solo quiz anual: España y Mundo con web. TLDR/TLDR AI 23/12 solo piezas secundarias. Dans 24/12. Dinero Claro 23/12 usado. The Trader sin edición nueva (última 17/12). David Hurtado omitido. Clima no disponible. radar.py con h.get('points'). Envío vía Microsoft 365.",
+      "titulares": [
+        "iOS 27.3.1 parchea CVE-2026-145459 explotado (MobileBackup)",
+        "Microsoft: Connectivity Assist de iOS 27 salta bloqueos de Defender",
+        "Google borra post de Cloud que admitía menos clics por IA",
+        "Figure The Loop: 400 humanoides con RL en flota",
+        "Apple pide desestimar contrademanda de OpenAI por secretos",
+        "OpenAI exige safety cases para investigación con inferencia",
+        "Epoch: modelos abiertos de portátil alcanzan frontera en 11 meses",
+        "Google: suscripciones AI Ultra más que duplicadas",
+        "Seguimiento: INTELLECT-5-mini 87B en 5,5 días",
+        "Anthropic OSS Scanner: 594 proyectos, 21.337 parches",
+        "Claude projects se mensajean (beta); Devin en iPhone",
+        "Radar: Neutrino-2 (Fermion, 26B en 4,8 GB)",
+        "Radar: ui-ux-pro-max-skill",
+        "Radar: RuView (sensado por Wi-Fi)",
+        "Radar: Firecracker vs gVisor para sandboxes de agentes (E2B)",
+        "Seguimiento: consultas del Rey 28-29/12, investidura semana del 11/1",
+        "Docentes Madrid bloquean Mesa Sectorial (huelga desde 14/10)",
+        "Rusia bombardea Ucrania antes de tregua navideña (19-20 muertos, Cruz Roja)",
+        "Perú: deslizamiento en Puno, 61 muertos",
+        "Dans: Google, ¿y para qué diablos voy a hacer clic?",
+        "Al día: IRPF 160.000 M€; cesta Navidad +6,8 %",
+        "FT: tregua EE. UU.-China hasta 10/7; GNL 45.000 M$; recompras 1,2 billones $",
+        "Término: ponerse corto",
+        "Dinero Claro: tu primer sueldo"
+      ]
     }
   ]
 }
