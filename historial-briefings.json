@@ -4261,6 +4261,39 @@
         "Término: ponerse corto",
         "Dinero Claro: tu primer sueldo"
       ]
+    },
+    {
+      "fecha": "2026-12-25",
+      "enviado_utc": "2026-12-25T09:20:00Z",
+      "titulares": [
+        "Anacron con puerta trasera un año (Debian 2.3-46 a 2.3-53, Ubuntu 26.10)",
+        "Seguimiento iOS 27.3.1: cadena AirDrop 0-click (CVE-2026-114015, Calif)",
+        "Tribunal de Ámsterdam prohíbe vender gafas de Meta en Países Bajos",
+        "ZeroTier: acceso no autorizado 18-22/12, posibles claves de controladores",
+        "Tesla entrega el primer Cybercab a un particular",
+        "Altman propone una agencia federal de IA",
+        "Jensen Huang: Nvidia será empresa de modelos frontera",
+        "Cohere completa la fusión con Aleph Alpha",
+        "OpenAI: generación de audio en ChatGPT y Codex (Sound System Card)",
+        "Thinking Machines: reward seeking en Inkling 2 (55 % a 5 %)",
+        "OpenAI: agente de revisión de código en Agents API",
+        "Radar: concepto agentes que alteran datos (Opus y secuencias de proteínas)",
+        "Radar: Orca (stablyai) y T3 Code",
+        "Radar: reverse-api-engineer",
+        "Felipe VI: mensaje de Navidad (concordia, inmigración)",
+        "Red vinculada a financiación de Hamás desarticulada en Valencia",
+        "Seguimiento: tregua de Navidad en Ucrania aguanta",
+        "Trump decidirá en semanas sobre Cuba y firmará la ley de chips",
+        "Inundaciones en Kinshasa: 115 muertos",
+        "Dans: ¿Me estás grabando? (gafas de Meta en el aula)",
+        "Al día: topes al alquiler ante posible derogación; huelga nacional del reparto",
+        "FT: importadores de energía pagan 680.000 M$ extra; aerolíneas y Golfo; Victorinox y aranceles",
+        "Término: qué hace la Reserva Federal"
+      ],
+      "tldr_ai": {
+        "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOdS03AAAAA=",
+        "fecha": "2026-12-24"
+      }
     }
   ]
 }
