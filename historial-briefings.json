@@ -4294,6 +4294,38 @@
         "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOdS03AAAAA=",
         "fecha": "2026-12-24"
       }
+    },
+    {
+      "fecha": "2026-12-26",
+      "titulares": [
+        "Freenet 1.0",
+        "Exceso de GPU de segunda mano por pedidos cancelados de Nvidia y deuda respaldada por GPU",
+        "BepiColombo: escudo solar de MPO sin soltar",
+        "Amazon no estrenará «Artificial» (película sobre Altman)",
+        "Seguimiento: OpenAI vuelve a usar EIM-1 con más controles",
+        "LangChain: 9 de 13 modelos se portan mal como agentes",
+        "Claude Conjectures: 18 hipótesis en prueba (GPR139 en tiburones)",
+        "Tencent Hy4.1-flash",
+        "Grok: modelo looped de 1,8 billones de parámetros (beta)",
+        "Pangram 4.2",
+        "Radar: concepto RSI de harness (RSIBench, RSI-Galaxy, Pydantic)",
+        "Radar: Inference Cooperative",
+        "Radar: google-gemini/demolab",
+        "Radar: pydantic/monty",
+        "Seguimiento: huelga de riders, Glovo suspende zonas y CCOO acude a Inspección",
+        "Seguimiento: pacto PP-Vox tras Reyes, investidura el 12/1",
+        "Seguimiento: fin de la tregua de Navidad y ataque sobre Kiev",
+        "Sheikh Hasina anuncia su vuelta el 28/12",
+        "Japón: 13 billones de yenes para defensa en 2027",
+        "Dans: Un aquelarre con permisos de administrador (METR, aprendizaje empresarial)",
+        "Al día: vivienda en 2027; el aceite de oliva se desploma en origen",
+        "FT: Revolut/Monzo y el fraude en Reino Unido; récord fiscal en China; Saab",
+        "Término: la plusvalía municipal"
+      ],
+      "tldr_ai": {
+        "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOfNcMoAAAA=",
+        "fecha": "2026-12-25"
+      }
     }
   ]
 }
