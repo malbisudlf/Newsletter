@@ -4383,6 +4383,41 @@
         "FT: capital riesgo y pensiones; la epidemia del calor",
         "Término: renta media y renta mediana"
       ]
+    },
+    {
+      "fecha": "2026-12-29",
+      "enviado_utc": "2026-12-29",
+      "nota": "Martes, disparo por API tras el correo de datos. MultiVersial/Klosh de vacaciones: España con web. TLDR y TLDR AI del 28/12 usadas. Guardian, Dans y David Hurtado sí. Sin The Trader ni Dinero Claro nuevos. Envío vía Microsoft 365.",
+      "tldr_ai": {
+        "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOi3nI8AAAA=",
+        "fecha": "2026-12-28"
+      },
+      "titulares": [
+        "Seguimiento: Anthropic retira la prueba antifraude de Claude Desktop (Umber Finch, 15-27/12)",
+        "Linux man-pages sin mantenedor por falta de patrocinio (Colomar)",
+        "Seguimiento: Ansible Galaxy, StepSecurity no halla colecciones manipuladas",
+        "Recuperado el código original del gusano Morris",
+        "Goodfire serie C 200 M$ (2.100 M$)",
+        "SSI registra marcas para IA como servicio",
+        "Mejoras de algoritmos: más de una al día (LessWrong)",
+        "Queja por exceso de cautela de Opus 5.6 (DeClaude)",
+        "Telegram TinyASR",
+        "Meta Stem Fission (y DeFormer)",
+        "Vercel AI Gateway Auto Routing",
+        "Radar: anomalyco/bloodshot",
+        "Radar: lusor-ai/lusor",
+        "Radar: Panniantong/Agent-Reach",
+        "Seguimiento: el Rey cierra consultas, Feijóo candidato",
+        "Protestas en España contra el ataque a Cuba",
+        "Gibraltar: el nuevo líder rechaza negociar soberanía",
+        "Seguimiento: Trump amenaza con ir hasta el final en Cuba",
+        "Serbia: Saičić gana la presidencia (83,7 %, participación 33 %)",
+        "Dans: La cobertura está por las nubes (HAPS, SoftBank/Sceye)",
+        "Hurtado: la especificación es el nuevo código fuente (Tidybox)",
+        "Al día: vivienda +14,5 % en 2026 (Tinsa); centros de datos y luz",
+        "FT: OPV europeas 2026; analistas y bancos centrales 2027; diez cisnes grises",
+        "Término: periodo de carencia de un préstamo"
+      ]
     }
   ]
 }
