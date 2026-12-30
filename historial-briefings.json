@@ -4418,6 +4418,41 @@
         "FT: OPV europeas 2026; analistas y bancos centrales 2027; diez cisnes grises",
         "Término: periodo de carencia de un préstamo"
       ]
+    },
+    {
+      "fecha": "2026-12-30",
+      "enviado_utc": "2026-12-30",
+      "nota": "Miércoles, disparo por API tras el correo de datos. MultiVersial/Klosh de vacaciones: España con web. TLDR y TLDR AI del 29/12 usadas. Guardian y Dans sí; David Hurtado sin edición nueva. The Trader sin edición nueva desde el 17/12 (incidencia); Dinero Claro sin edición nueva. Envío vía Microsoft 365.",
+      "tldr_ai": {
+        "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOi3nJYAAAA=",
+        "fecha": "2026-12-29"
+      },
+      "titulares": [
+        "Robo de código de Gemini 4 Hydrogen y Carbon (8-K de Alphabet)",
+        "glibc CVE-2026-136270: root local vía OUTPUT_CHARSET (Wakefield)",
+        "ConfusedTCP CVE-2026-157840 (kernel Linux remoto)",
+        "Mistral Vibe: intrusión en sandboxes del 3-4/11",
+        "Musk, Altman, Zuckerberg, Pichai y Amodei citados en la Cámara el 9/2",
+        "Investigadores de OpenAI y Anthropic declaran rebaja de estándares de seguridad",
+        "Physical Intelligence 1.500 M$ (20.600 M$) y π1",
+        "Seguimiento: Opus 5.6 capaz pero problemático (Zvi, Fang Wu)",
+        "Codex Cloud: previsualizaciones de apps iOS",
+        "Amazon Bedrock Managed Agents for OpenAI (preview)",
+        "MiniCPM-o 5.5 (OpenBMB)",
+        "Radar: simeronAI/marlin (Marlin-4B)",
+        "Radar: BitterSecurity/Decepticon y colombo-77/Trapman",
+        "Radar: concepto dreaming (Supermemory Learner-1)",
+        "Seguimiento: el Rey propone a Feijóo, investidura 12-13/1",
+        "Supremo inadmite recurso de Telefónica contra la CNMC por el fútbol",
+        "Qué cambia el 1/1/2027 (SMI 1.286 €, pensiones +3,5 %)",
+        "Seguimiento: Trump y las conversaciones con Cuba; Cuba rompe relaciones",
+        "Gaza supera los 75.000 muertos",
+        "Canje de 1.400 prisioneros Rusia-Ucrania",
+        "Dans: Mucho salto mortal… ¿y el turno de noche? (humanoides)",
+        "Al día: el oro cae más del 30 % desde máximos",
+        "FT: bitcoin y miedo cuántico; Long Beach récord; hedge funds récord",
+        "Término: deducción, reducción y desgravación"
+      ]
     }
   ]
 }
