@@ -4453,6 +4453,43 @@
         "FT: bitcoin y miedo cuántico; Long Beach récord; hedge funds récord",
         "Término: deducción, reducción y desgravación"
       ]
+    },
+    {
+      "fecha": "2026-12-31",
+      "enviado_utc": "2026-12-31",
+      "nota": "Jueves, disparo por API tras el correo de datos. MultiVersial/Klosh de vacaciones: España con web. TLDR y TLDR AI del 30/12 usadas. Guardian (repaso del año, solo Cuba) y Dans sí; David Hurtado sin edición nueva. The Trader sin edición nueva desde el 17/12 (incidencia). Dinero Claro del 30/12 usado. Envío vía Microsoft 365.",
+      "tldr_ai": {
+        "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOi3nJwAAAAA",
+        "fecha": "2026-12-30"
+      },
+      "titulares": [
+        "NIST depreca P-256 y Ed25519 ya y las prohíbe tras 2027 (crypto-transitions)",
+        "Seguimiento: Glistening Summit, otro módulo de huella en Claude Desktop; Declaude",
+        "Ley de Trump: veto de 15 años a vehículos conectados chinos",
+        "SpaceX Lunarlink: 605 satélites lunares (FCC)",
+        "Moore Threads S180 (96 GB VRAM)",
+        "constantterm/gln: pruebas Lean de reciprocidad de Langlands (verificación Sutherland)",
+        "NYT: SpaceX usó Claude para entrenar Grok",
+        "Corea del Sur: 4,645 billones de wones para empresa privada de IA de frontera",
+        "Qwen-Image-3.5 y Qwen-Audio-4 (chips Zhenwu)",
+        "Xiaomi-Robotics-2",
+        "vLLM-Router: planificación consciente de agentes",
+        "Radar: cursor/plugins, mattpocock/skills, impeccable, shrooms.md (plugins de agente)",
+        "Radar: Ladybird para Windows y tgk (Terminal Graphics Kit)",
+        "Radar: FermionResearch/Neutrino-2 y paper sobre modelos en bucle",
+        "Radar: computerplease.dev",
+        "Detenido el presunto autor del ciberataque a la DGT (operación Gridlock, IA ofensiva)",
+        "IPC de diciembre 3,5 % y euríbor 3,333 %",
+        "Fin de la FINUL en el Líbano",
+        "Seguimiento: EE. UU. pide salir de Cuba; Díaz-Canel no se rinde; Air Europa cancela vuelos",
+        "Seguimiento: tregua de Año Nuevo Rusia-Ucrania",
+        "Martinelli condenado a 10 años (Odebrecht)",
+        "Dans: Europa y la soberanía… de cortar la cinta",
+        "Al día: último día del descuento de 20 céntimos en gasolina; fugas de datos de Hacienda",
+        "FT: arancel al cobre; petróleo e Irán; hedge funds y caída de la IA",
+        "Término: independencia financiera (FIRE)",
+        "Dinero Claro: cuánto cuesta independizarse"
+      ]
     }
   ]
 }
