@@ -4490,6 +4490,43 @@
         "Término: independencia financiera (FIRE)",
         "Dinero Claro: cuánto cuesta independizarse"
       ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "enviado_utc": "2027-01-01",
+      "nota": "Viernes festivo, disparo por API tras el correo de datos (09:00 UTC). MultiVersial/Klosh de vacaciones: España y mundo con web (RTVE, BBC, El País). TLDR y TLDR AI del 31/12 usadas. Guardian (agenda 2027, sin noticias útiles) y Dans sí. The Trader nº 187 (31/12) usado. Sin Dinero Claro nuevo. Envío vía Microsoft 365.",
+      "tldr_ai": {
+        "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOvdFc4AAAA=",
+        "fecha": "2026-12-31"
+      },
+      "titulares": [
+        "Seguimiento: Claude Sift Beacon Evidence (Sift vía s-cdn.anthropic.com recibe títulos de chats)",
+        "Codex Desktop envía diffs de Git a analítica con analítica desactivada (issue #71902)",
+        "OpenAI se plantea integración vertical: Jalapeño y centro de datos de Ohio (Semafor)",
+        "Mozilla: la DMA dio 8 M de usuarios a Firefox",
+        "Amodei: la seguridad, prioridad máxima de Anthropic en 2027; cómputo ligado a hitos de seguridad",
+        "Seguimiento: Musk dice que SpaceX recupera acceso a Claude",
+        "Grok 5 beta",
+        "River-1-Base (2,66T parámetros, pesos abiertos)",
+        "LLaDA3.0-Air-Preview (Ant Group)",
+        "Radar: Opus 5.5 como policía de licencias y Ask HN alternativas a Claude",
+        "Radar: physicsdolphin/nv-uefi-unlocker",
+        "Radar: agent-sprite-forge y Wet Pixels (skills para juegos)",
+        "Radar: The Last Shelf",
+        "China reduce al 5 % el arancel al aceite de oliva",
+        "TUR del gas +8 % en enero",
+        "Seguimiento: Feijóo ronda de contactos el 7/1",
+        "Huelga de repartidores en Año Nuevo",
+        "Avalancha en Cachemira (Gurez), más de 30 muertos",
+        "Trump sube al 35 % los aranceles a coches canadienses",
+        "Seguimiento: Irán, 'nada inminente', petróleo +6 %",
+        "Seguimiento: la CIA contradice a Trump sobre drones cubanos; evacuación de estadounidenses",
+        "Dans: ¿A partir de qué edad está bien que te espíen? (KIDS Act)",
+        "Al día: jubilación a los 67; calendario laboral 2027",
+        "FT: encuesta IA y empleo 2027; paro de banqueros suizos; ONU y tasas digitales",
+        "Término: fondo indexado",
+        "The Trader nº 187: Fed y subidas en 2027; coste de la criptografía poscuántica; mundo sin reglas"
+      ]
     }
   ]
 }
