@@ -4527,6 +4527,41 @@
         "Término: fondo indexado",
         "The Trader nº 187: Fed y subidas en 2027; coste de la criptografía poscuántica; mundo sin reglas"
       ]
+    },
+    {
+      "fecha": "2027-01-02",
+      "enviado_utc": "2027-01-02",
+      "nota": "Sábado, disparo por API tras el correo de datos (09:00 UTC). Sin Klosh/Guardian/MultiVersial (fin de semana): España y mundo con web vía sandbox Composio (WebSearch/WebFetch locales sin resultados 2027 o bloqueados). TLDR y TLDR AI del 01/01 usadas. Dans sí. Sin The Trader ni Dinero Claro nuevos. HN del radar falló por KeyError 'points' y se recuperó. Envío vía Microsoft 365.",
+      "tldr_ai": {
+        "email_id": "AQMkADAwATNiZmYAZC1iNzlhLTVkMmUtMDACLTAwCgBGAAADRJrQZp4UiE2DEpCnemwl5gcAdHd5ScS6VE6RFEld6JFydQAIbB_d1wAAAHR3eUnEulROkRRJXeiRcnUACOxlB-IAAAA=",
+        "fecha": "2027-01-01"
+      },
+      "titulares": [
+        "FCC autoriza a Starcloud 88.000 satélites-centro de datos",
+        "Tesla Optimus Gen 3: vídeo de fútbol sin teleoperación; línea de Fremont",
+        "Travis CI cierra tras el 30/06/2027",
+        "China prepara represalia medida a las restricciones de chips de EE. UU.",
+        "Acuerdo de la Casa Blanca: auditores externos de seguridad de IA (plazo 31/12)",
+        "Seguimiento: Anthropic pide perdón y auditará proveedores (Patil); LessWrong, Opus 5.6 y telemetría",
+        "Seguimiento: OpenAI reconoce y corrige el bug de ChatGPT Desktop (diffs con analítica desactivada)",
+        "WSJ: S&P 500 con 900.000 empleados menos en 2026",
+        "Piccolo 1.5 (Alibaba AgentScope, 4B/9B/27B)",
+        "Gemini 4 Neon 2 en prueba de bugs del kernel Linux (Sashiko)",
+        "Seguimiento: Grok 5, 1,8T parámetros y TOS polémicas",
+        "Radar: Microsoft TRELLIS.3",
+        "Radar: lenguaje Blood",
+        "Radar: KeygraphHQ/shannon (pentester IA)",
+        "Radar: concepto agent/goal/imagination-class (Willison) y NVIDIA/SkillEvaluator",
+        "Seguimiento: PP y Vox sin pacto, investidura 12-13/1",
+        "Pensión media de jubilación duplicada en 19 años (1.580,70 €)",
+        "Borrasca Eric: avisos en 15 comunidades",
+        "Seguimiento: EE. UU. e Israel bombardean Irán; represalias en el Golfo; Irak 13 muertos",
+        "Gaza: al menos 18 muertos el 1/1",
+        "Dans: Como Noruega… pero con Zuckerberg",
+        "Al día: el bum de los trasteros",
+        "FT: muro de preocupaciones 2027; Blue Whale recorta Nvidia; Project Vault",
+        "Término: exención por reinversión en vivienda habitual"
+      ]
     }
   ]
 }
